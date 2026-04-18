@@ -1,0 +1,6 @@
+gspread
+google-auth
+playwright
+slack-bolt[async]
+python-dotenv
+google-genai
